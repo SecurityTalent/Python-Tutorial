@@ -67,14 +67,30 @@
 # print(a.split(",")) 
 # print(a.split(",")[1]) 
 
-a = "Hello "
-b = "world"
-c = a + b
-print(c)
+# a = "Hello "
+# b = "world"
+# c = a + b
+# print(c)
+
+
+# # Format - Strings
+
+# age = 36
+# #This will produce an error:
+# txt = f"My name is John, I am {age}"
+# print(txt)
+
+
+# # Placeholders and Modifiers
+# price  = 34
+# text = f"this price is {price} TK"
+# print(text)
 
 
 
-
+price = 23
+txt = f'This price is {price:.2f} TK'
+print(txt)
 
 
 
