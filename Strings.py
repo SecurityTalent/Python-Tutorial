@@ -88,9 +88,76 @@
 
 
 
-price = 23
-txt = f'This price is {price:.2f} TK'
-print(txt)
+# price = 23
+# txt = f'This price is {price:.2f} TK'
+# print(txt)
+
+
+# Escape Characters
+
+# text = "we are the so-called \"vikings\" for the north"
+
+
+
+
+# Escape Characters
+
+# \' 	Single Quote 	
+# \\ 	Backslash 	
+# \n 	New Line 	
+# \r 	Carriage Return 	
+# \t 	Tab 	
+# \b 	Backspace 	
+# \f 	Form Feed 	
+# \ooo 	Octal value 	
+# \xhh 	Hex value
+
+# text = "Hello \"\n World"
+# print(text)
+
+
+# String Methods
+# Note: All string methods return new values. They do not change the original string.
+
+
+
+# Python String capitalize() Method
+# Converts the first character to upper case
+
+# text = "Hello World"
+# print(text.capitalize())
+
+
+# txt = "python is FUN!"
+# x = txt.capitalize()
+# print (x) 
+
+# Converts string into lower case
+# print(txt.casefold())
+
+
+# Print the word "banana", taking up the space of 20 characters, with "banana" in the middle:
+
+# txt = "banana"
+# x = txt.center(20)
+# print(x) 
+
+
+# txt = "banana"
+# x = txt.center(20, "O")
+# print(x) 
+
+txt = "I love apples, apple are my favorite fruit"
+x = txt.count("apple")
+print(x) 
+
+
+# https://www.w3schools.com/python/python_ref_string.asp
+
+
+
+
+
 
 
 
