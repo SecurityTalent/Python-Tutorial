@@ -147,18 +147,77 @@
 # x = txt.center(20, "O")
 # print(x) 
 
-txt = "I love apples, apple are my favorite fruit"
-x = txt.count("apple")
-print(x) 
+# txt = "I love apples, apple are my favorite fruit"
+# x = txt.count("apple")
+# print(x) 
 
 
 # https://www.w3schools.com/python/python_ref_string.asp
 
+# name = "Mehedi"
+# age = 25
+# text = "My name is {} and I am {} years old"
+# print(text.format(name, age))
+
+
+# format_map()
+# data = {
+#     "name": "Mehedi",
+#     "age": 25
+# }
+
+# text = "My name is {name} and I am {age} years old"
+
+# print(text.format_map(data))
 
 
 
+data = {
+    "name": "Mehedi Hasa"
+}
+text = "My Name is {name}"
+print(text.format_map(data))
 
 
+# join()
+words = ["Python", "Java", "C++"]
+result = " ".join(words)
+print(result)
 
 
+# lstrip()
+text = "   Python"
+print(text.lstrip())
 
+text = "###Python"
+print(text.lstrip("#"))
+
+# partition()
+text = "Python is awesome"
+print(text.partition("is"))
+
+
+# replace()
+text = "I love Java"
+print(text.replace("Java", "Python"))
+
+# splitlines()
+text = "Hello\nWorld\nPython"
+print(text.splitlines())
+
+
+#! কোন Method-গুলো বেশি গুরুত্বপূর্ণ?
+
+# Method	বাস্তব ব্যবহার
+# split()	Input বা Log ভাগ করা
+# join()	Data একসঙ্গে যুক্ত করা
+# replace()	Text পরিবর্তন করা
+# strip()	Extra whitespace সরানো
+# find()	Text খুঁজে বের করা
+# startswith()	File বা URL যাচাই
+# endswith()	File extension যাচাই
+# lower()	Case normalization
+# encode()	String থেকে Bytes তৈরি
+# count()	নির্দিষ্ট Text গণনা
+# isnumeric()	Numeric input পরীক্ষা
+# format()	Dynamic text তৈরি
