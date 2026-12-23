@@ -65,10 +65,12 @@
 
 
 # Functions can Return a Boolean
-
 def MyFunction() :
     return True
 print(MyFunction())
+
+
+
 
 
 

@@ -1,0 +1,11 @@
+{
+    "title": "W3Schools Online Web Tutorials",
+    "description": "Well organized and easy to understand Web building tutorials with lots of examples of how to use HTML, CSS, JavaScript, SQL, Python, PHP, Bootstrap, Java, XML and more.",
+    "keywords": "HTML, Python, CSS, SQL, JavaScript, How to, PHP, Java, C, C++, C#, jQuery, Bootstrap, Colors, W3.CSS, XML, MySQL, Icons, NodeJS, React, Graphics, Angular, R, AI, Git, Data Science, Code Game, Tutorials, Programming, Web Development, Training, Learning, Quiz, Exercises, Courses, Lessons, References, Examples, Learn to code, Source code, Demos, Tips, Website",
+    "og_site_name": "W3Schools",
+    "og_url": "https://www.w3schools.com/",
+    "og_title": "W3Schools.com",
+    "og_description": "W3Schools offers free online tutorials, references and exercises in all the major languages of the web. Covering popular subjects like HTML, CSS, JavaScript, Python, SQL, Java, and many, many more.",
+    "og_image": "https://www.w3schools.com/images/w3schools_logo_436_2.png",
+    "manifest": "/site.webmanifest"
+}
